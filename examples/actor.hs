@@ -5,7 +5,10 @@ module Main (main) where
 import Control.Concurrent (Chan, forkIO, newChan, readChan)
 import Control.Monad (void)
 import OM.Fork (Responder, call, cast, respond)
-
+import Prelude
+  ( Enum(succ), Monad((>>=)), Num((*)), Semigroup((<>)), ($), (.), (=<<), IO
+  , Int, String, print, putStrLn, reverse
+  )
 
 {- | Messages that can be sent to the actor. -}
 data MyMsg
