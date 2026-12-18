@@ -10,6 +10,7 @@ import Control.Monad (void)
 import Control.Monad.IO.Class (MonadIO(liftIO))
 import Control.Monad.Logger (runStdoutLoggingT)
 import OM.Fork (race, runRace, wait)
+import Prelude (($), (.), IO, error, putStrLn)
 
 main :: IO ()
 main =
